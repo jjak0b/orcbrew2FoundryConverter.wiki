@@ -1,0 +1,2 @@
+* [generate id/ import compendium using API](https://www.reddit.com/r/FoundryVTT/comments/io1cbe/how_to_generate_ids_when_importing_compendiums/)
+> * [script](https://gist.github.com/mooped/428d23605d497aef05b58f121485bd96) and [template](https://gist.github.com/mooped/91fadb6340d49421e231067b705e230e)
